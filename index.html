@@ -1,0 +1,516 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta
+      name="description"
+      content="Studio Aura — design de interiores de luxo em São Paulo. Curadoria, concepção e materialização para residências exclusivas."
+    />
+    <title>Studio Aura | Design de Interiores de Luxo</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Bodoni+Moda:ital,opsz,wght@0,6..96,400;0,6..96,500;1,6..96,400&family=Manrope:wght@300;400;600&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="src/css/styles.css" />
+  </head>
+  <body>
+    <a class="skip-link" href="#conteudo-principal">Ir para o conteúdo</a>
+
+    <header class="site-header" id="site-header">
+      <div class="site-header__inner container">
+        <a class="site-logo" href="#" aria-label="Studio Aura — início">
+          <span class="site-logo__text">Studio Aura</span>
+        </a>
+
+        <button
+          class="nav-toggle"
+          type="button"
+          aria-expanded="false"
+          aria-controls="site-nav"
+          aria-label="Abrir menu de navegação"
+        >
+          <span class="nav-toggle__bar" aria-hidden="true"></span>
+          <span class="nav-toggle__bar" aria-hidden="true"></span>
+        </button>
+
+        <nav class="site-nav" id="site-nav" aria-label="Principal">
+          <ul class="site-nav__list">
+            <li><a class="site-nav__link" href="#galeria">Portfólio</a></li>
+            <li><a class="site-nav__link" href="#essencia">Projetos</a></li>
+            <li><a class="site-nav__link" href="#sobre">Sobre</a></li>
+            <li><a class="site-nav__link" href="#contato">Contato</a></li>
+          </ul>
+          <a class="btn btn--ghost header-cta" href="#contato">Quero um orçamento</a>
+        </nav>
+      </div>
+    </header>
+
+    <main id="conteudo-principal">
+      <!-- Hero -->
+      <section class="hero" id="hero" aria-label="Abertura">
+        <div class="hero__media" aria-hidden="true">
+          <video
+            class="hero__video"
+            src="src/assets/interior-dark-video.mp4"
+            autoplay
+            muted
+            loop
+            playsinline
+            preload="metadata"
+            poster=""
+          ></video>
+          <div class="hero__scrim"></div>
+        </div>
+
+        <div class="hero__content container reveal">
+          <h1 class="hero__title display-xl">
+            <span class="hero__title-line">Onde o Luxo Encontra</span>
+            <span class="hero__title-accent">a Alma</span>
+          </h1>
+          <a class="btn btn--ghost hero__cta" href="#essencia">
+            <span>Conhecer o estúdio</span>
+            <svg class="btn__icon" width="16" height="16" viewBox="0 0 16 16" fill="none" aria-hidden="true">
+              <path d="M3 8h10M9 4l4 4-4 4" stroke="currentColor" stroke-width="1.2" />
+            </svg>
+          </a>
+        </div>
+      </section>
+
+      <!-- Build Sequence -->
+      <section
+        class="build-sequence"
+        id="build-sequence"
+        aria-label="Sequência do processo Studio Aura"
+      >
+        <div class="build-sequence__pin">
+          <video
+            class="build-sequence__video"
+            src="assets_/video-camadas.mp4"
+            muted
+            playsinline
+            preload="auto"
+          ></video>
+          <div class="build-sequence__scrim" aria-hidden="true"></div>
+          <div class="build-sequence__overlay">
+            <article class="build-sequence__step build-sequence__step--left" data-step="0">
+              <span class="build-sequence__index label-caps">Ato I</span>
+              <h2 class="build-sequence__title headline-md">Curadoria</h2>
+              <p class="build-sequence__text body-md">
+                Inventário de desejos, rotinas e silêncios. Materiais e obras selecionados
+                com o rigor de uma galeria privada.
+              </p>
+            </article>
+            <article class="build-sequence__step build-sequence__step--right" data-step="1">
+              <span class="build-sequence__index label-caps">Ato II</span>
+              <h2 class="build-sequence__title headline-md">Concepção</h2>
+              <p class="build-sequence__text body-md">
+                Luz, textura e proporção em estudos editoriais até o espaço revelar
+                sua narrativa única.
+              </p>
+            </article>
+            <article class="build-sequence__step build-sequence__step--left" data-step="2">
+              <span class="build-sequence__index label-caps">Ato III</span>
+              <h2 class="build-sequence__title headline-md">Material na pele</h2>
+              <p class="build-sequence__text body-md">
+                Obra acompanhada em cada etapa. Pedras, madeiras e metais com acabamento
+                impecável — luxo que se sente ao toque.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+
+      <!-- Essência -->
+      <section class="essencia section" id="essencia" aria-labelledby="essencia-heading">
+        <div class="container">
+          <header class="section-header section-header--left reveal">
+            <div class="aura-divider" aria-hidden="true"></div>
+            <h2 class="section-header__title headline-lg" id="essencia-heading">
+              Nossa Essência em 3 Atos
+            </h2>
+          </header>
+
+          <ol class="essencia__grid">
+            <li class="essencia__item reveal" style="--reveal-index: 0">
+              <span class="essencia__number" aria-hidden="true">01</span>
+              <h3 class="essencia__title headline-md">Curadoria</h3>
+              <p class="essencia__text body-md">
+                Cada projeto começa com escuta ativa e um inventário preciso de desejos,
+                rotinas e silêncios desejados. Selecionamos materiais, obras e fornecedores
+                com o rigor de uma galeria privada.
+              </p>
+            </li>
+            <li class="essencia__item reveal" style="--reveal-index: 1">
+              <span class="essencia__number" aria-hidden="true">02</span>
+              <h3 class="essencia__title headline-md">Concepção</h3>
+              <p class="essencia__text body-md">
+                Desenhamos atmosferas antes de plantas: luz, textura e proporção dialogam
+                em estudos editoriais até que o espaço revele sua narrativa única.
+              </p>
+            </li>
+            <li class="essencia__item reveal" style="--reveal-index: 2">
+              <span class="essencia__number" aria-hidden="true">03</span>
+              <h3 class="essencia__title headline-md">Material na pele</h3>
+              <p class="essencia__text body-md">
+                Acompanhamos cada etapa de obra com presença técnica. Pedras, madeiras e
+                metais encontram acabamento impecável — luxo que se sente ao toque.
+              </p>
+            </li>
+          </ol>
+        </div>
+      </section>
+
+      <!-- Galeria -->
+      <section class="galeria section" id="galeria" aria-labelledby="galeria-heading">
+        <div class="container">
+          <header class="section-header section-header--center reveal">
+            <h2 class="section-header__title headline-lg" id="galeria-heading">
+              Galeria de Sonhos
+            </h2>
+            <p class="section-header__subtitle label-caps">Arte, luxo e exclusividade</p>
+          </header>
+
+          <div class="galeria__grid">
+            <figure class="galeria__item galeria__item--wide reveal" style="--reveal-index: 0">
+              <img
+                src="src/assets/projeto-sala.png"
+                alt="Sala de estar com pé-direito duplo e iluminação indireta dourada"
+                width="1200"
+                height="800"
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption class="galeria__caption label-caps">Living Jardins</figcaption>
+            </figure>
+            <figure class="galeria__item galeria__item--tall reveal" style="--reveal-index: 1">
+              <img
+                src="src/assets/projeto-quarto.png"
+                alt="Suíte master com cabeceira estofada e tons neutros"
+                width="800"
+                height="1200"
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption class="galeria__caption label-caps">Master Itaim</figcaption>
+            </figure>
+            <figure class="galeria__item reveal" style="--reveal-index: 2">
+              <img
+                src="src/assets/projeto-cozinha.png"
+                alt="Cozinha gourmet com ilha em mármore e eletros embutidos"
+                width="800"
+                height="600"
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption class="galeria__caption label-caps">Gourmet Morumbi</figcaption>
+            </figure>
+            <figure class="galeria__item reveal" style="--reveal-index: 3">
+              <img
+                src="src/assets/projeto-banheiro.png"
+                alt="Banheiro spa com revestimento em pedra natural"
+                width="800"
+                height="600"
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption class="galeria__caption label-caps">Spa Alto de Pinheiros</figcaption>
+            </figure>
+            <figure class="galeria__item reveal" style="--reveal-index: 4">
+              <img
+                src="src/assets/projeto-biblioteca.png"
+                alt="Biblioteca residencial com estantes em madeira escura"
+                width="800"
+                height="600"
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption class="galeria__caption label-caps">Biblioteca Faria Lima</figcaption>
+            </figure>
+            <figure class="galeria__item reveal" style="--reveal-index: 5">
+              <img
+                src="src/assets/projeto-sala-2.png"
+                alt="Sala de jantar com mesa em madeira e lustre escultural"
+                width="800"
+                height="600"
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption class="galeria__caption label-caps">Dining Brooklin</figcaption>
+            </figure>
+            <figure class="galeria__item galeria__item--accent reveal" style="--reveal-index: 6">
+              <img
+                src="src/assets/projeto-terracota.png"
+                alt="Detalhe arquitetônico em terracota e bronze"
+                width="800"
+                height="600"
+                loading="lazy"
+                decoding="async"
+              />
+              <figcaption class="galeria__caption label-caps">Detalhe Vila Nova</figcaption>
+            </figure>
+          </div>
+        </div>
+      </section>
+
+      <!-- Sobre -->
+      <section class="sobre section" id="sobre" aria-labelledby="sobre-heading">
+        <div class="container sobre__layout">
+          <div class="sobre__visual reveal">
+            <div class="sobre__frame sobre__frame--back" aria-hidden="true"></div>
+            <div class="sobre__frame sobre__frame--front">
+              <img
+                class="sobre__portrait"
+                src="src/assets/projeto-biblioteca.png"
+                alt="Retrato editorial da arquiteta Marina Vasconcelos no ateliê"
+                width="560"
+                height="720"
+                loading="lazy"
+                decoding="async"
+              />
+            </div>
+          </div>
+
+          <div class="sobre__content reveal">
+            <h2 class="sobre__title headline-lg" id="sobre-heading">A Visão por Trás da Aura</h2>
+            <div class="sobre__body">
+              <p class="body-md">
+                Marina Vasconcelos fundou o Studio Aura após uma década entre escritórios
+                internacionais e residências privadas em São Paulo. Sua assinatura une
+                precisão técnica e sensibilidade poética — cada ambiente é tratado como
+                obra autoral.
+              </p>
+              <p class="body-md">
+                O escritório atua exclusivamente em projetos residenciais de alto padrão,
+                com equipe enxuta e acompanhamento direto da fundadora em todas as fases.
+              </p>
+              <blockquote class="sobre__quote">
+                <p>
+                  Luxo, para mim, é o silêncio que sobra quando cada detalhe encontra seu lugar.
+                </p>
+              </blockquote>
+            </div>
+            <dl class="sobre__stats">
+              <div class="sobre__stat">
+                <dt class="sobre__stat-value headline-md">12+</dt>
+                <dd class="sobre__stat-label label-caps">Anos de mercado</dd>
+              </div>
+              <div class="sobre__stat">
+                <dt class="sobre__stat-value headline-md">47</dt>
+                <dd class="sobre__stat-label label-caps">Projetos entregues</dd>
+              </div>
+              <div class="sobre__stat">
+                <dt class="sobre__stat-value headline-md">15+</dt>
+                <dd class="sobre__stat-label label-caps">Prêmios nacionais</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
+      </section>
+
+      <!-- Depoimentos -->
+      <section class="depoimentos section" id="depoimentos" aria-labelledby="depoimentos-heading">
+        <div class="container">
+          <header class="section-header section-header--center reveal">
+            <h2 class="section-header__title headline-lg" id="depoimentos-heading">
+              Ecos de Experiências
+            </h2>
+          </header>
+
+          <div class="depoimentos__track" id="depoimentos-track">
+            <article class="depoimento reveal" style="--reveal-index: 0">
+              <span class="depoimento__mark" aria-hidden="true">&ldquo;</span>
+              <p class="depoimento__text">
+                Marina traduziu nossa rotina em espaços que respiram. Cada reunião era
+                cirúrgica, cada escolha de material, inevitável.
+              </p>
+              <footer class="depoimento__author">
+                <cite>Helena Moura</cite>
+                <span class="depoimento__role label-caps">Colecionadora, Jardins</span>
+              </footer>
+            </article>
+            <article class="depoimento reveal" style="--reveal-index: 1">
+              <span class="depoimento__mark" aria-hidden="true">&ldquo;</span>
+              <p class="depoimento__text">
+                O Studio Aura entregou uma cozinha que parece galeria. A obra foi
+                monitorada com precisão milimétrica do início ao último puxador.
+              </p>
+              <footer class="depoimento__author">
+                <cite>Ricardo Almada</cite>
+                <span class="depoimento__role label-caps">Empresário, Morumbi</span>
+              </footer>
+            </article>
+            <article class="depoimento reveal" style="--reveal-index: 2">
+              <span class="depoimento__mark" aria-hidden="true">&ldquo;</span>
+              <p class="depoimento__text">
+                Sensibilidade rara. Conseguiram equilibrar minimalismo e calor humano
+                sem um único excesso — nossa suíte virou refúgio.
+              </p>
+              <footer class="depoimento__author">
+                <cite>Camila Teixeira</cite>
+                <span class="depoimento__role label-caps">Diretora criativa, Itaim</span>
+              </footer>
+            </article>
+          </div>
+
+          <div class="depoimentos__controls" aria-label="Navegação de depoimentos">
+            <button class="depoimentos__btn" type="button" data-depoimento="prev" aria-label="Depoimento anterior">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M12 4l-6 6 6 6" stroke="currentColor" stroke-width="1.2" />
+              </svg>
+            </button>
+            <button class="depoimentos__btn" type="button" data-depoimento="next" aria-label="Próximo depoimento">
+              <svg width="20" height="20" viewBox="0 0 20 20" fill="none" aria-hidden="true">
+                <path d="M8 4l6 6-6 6" stroke="currentColor" stroke-width="1.2" />
+              </svg>
+            </button>
+          </div>
+        </div>
+      </section>
+
+      <!-- Contato -->
+      <section class="contato section" id="contato" aria-labelledby="contato-heading">
+        <div class="container contato__layout">
+          <div class="contato__info reveal">
+            <h2 class="contato__title headline-lg" id="contato-heading">Dê Forma ao Seu Desejo</h2>
+            <p class="contato__lead body-md">
+              Conte-nos sobre o espaço que você imagina. Retornamos em até 48 horas úteis
+              com uma conversa inicial personalizada.
+            </p>
+            <ul class="contato__channels">
+              <li>
+                <a class="contato__channel" href="mailto:contato@studioaura.com.br">
+                  <svg class="contato__icon" width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+                    <rect x="2" y="4" width="14" height="10" rx="0" stroke="currentColor" stroke-width="1.2" />
+                    <path d="M2 5l7 5 7-5" stroke="currentColor" stroke-width="1.2" />
+                  </svg>
+                  <span>contato@studioaura.com.br</span>
+                </a>
+              </li>
+              <li>
+                <a
+                  class="contato__channel"
+                  href="https://w.app/wwjsyn"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                >
+                  <svg class="contato__icon" width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+                    <path d="M9 2a7 7 0 00-6.1 10.5L2 16l3.6-1A7 7 0 109 2z" stroke="currentColor" stroke-width="1.2" />
+                  </svg>
+                  <span>+55 61 99423-9112</span>
+                </a>
+              </li>
+              <li>
+                <span class="contato__channel contato__channel--static">
+                  <svg class="contato__icon" width="18" height="18" viewBox="0 0 18 18" fill="none" aria-hidden="true">
+                    <path d="M9 2.5l2 4.5 5 .5-3.8 3.5 1 5L9 13.5 4.8 16l1-5L2 7.5l5-.5L9 2.5z" stroke="currentColor" stroke-width="1.2" />
+                  </svg>
+                  <span>Avenida Paulista, 0000 — São Paulo, SP</span>
+                </span>
+              </li>
+            </ul>
+          </div>
+
+          <form class="contato__form reveal" id="contato-form" novalidate>
+            <div class="field" data-field="nome">
+              <label class="field__label label-caps" for="nome">Nome</label>
+              <input
+                class="field__input"
+                type="text"
+                id="nome"
+                name="nome"
+                autocomplete="name"
+                placeholder="Seu nome completo"
+                required
+              />
+              <p class="field__error" id="nome-error" role="alert"></p>
+            </div>
+            <div class="field" data-field="email">
+              <label class="field__label label-caps" for="email">E-mail</label>
+              <input
+                class="field__input"
+                type="email"
+                id="email"
+                name="email"
+                autocomplete="email"
+                placeholder="voce@email.com"
+                required
+              />
+              <p class="field__error" id="email-error" role="alert"></p>
+            </div>
+            <div class="field" data-field="telefone">
+              <label class="field__label label-caps" for="telefone">Telefone</label>
+              <input
+                class="field__input"
+                type="tel"
+                id="telefone"
+                name="telefone"
+                autocomplete="tel"
+                placeholder="(11) 00000-0000"
+              />
+              <p class="field__error" id="telefone-error" role="alert"></p>
+            </div>
+            <div class="field" data-field="projeto">
+              <label class="field__label label-caps" for="projeto">Descrição do projeto</label>
+              <textarea
+                class="field__input field__input--area"
+                id="projeto"
+                name="projeto"
+                rows="3"
+                placeholder="Metragem, bairro, prazo desejado..."
+                required
+              ></textarea>
+              <p class="field__error" id="projeto-error" role="alert"></p>
+            </div>
+            <button class="btn btn--ghost btn--full" type="submit">
+              <span class="btn__submit-text">Solicitar consultoria</span>
+              <span class="btn__submit-loading" hidden>Enviando...</span>
+            </button>
+            <p class="contato__success" id="form-success" role="status" tabindex="-1" hidden>
+              Mensagem recebida. Entraremos em contato em breve.
+            </p>
+          </form>
+        </div>
+      </section>
+    </main>
+
+    <footer class="site-footer">
+      <div class="site-footer__rule" aria-hidden="true"></div>
+      <div class="container site-footer__inner">
+        <a class="site-logo site-logo--footer" href="#" aria-label="Studio Aura — início">
+          <span class="site-logo__text">Studio Aura</span>
+        </a>
+        <nav class="site-footer__nav" aria-label="Rodapé">
+          <a href="#galeria">Portfólio</a>
+          <a href="#essencia">Projetos</a>
+          <a href="#sobre">Sobre</a>
+          <a href="#contato">Contato</a>
+        </nav>
+        <p class="site-footer__social label-caps">@studioaura_interiores</p>
+      </div>
+    </footer>
+
+    <a
+      class="fab-whatsapp"
+      href="https://w.app/wwjsyn"
+      target="_blank"
+      rel="noopener noreferrer"
+      aria-label="Conversar no WhatsApp"
+    >
+      <svg width="22" height="22" viewBox="0 0 22 22" fill="none" aria-hidden="true">
+        <path
+          d="M11 2a9 9 0 00-7.8 13.5L2 20l4.5-1.2A9 9 0 1011 2z"
+          stroke="currentColor"
+          stroke-width="1.3"
+        />
+        <path d="M8 10.5c.5 2 2.5 3.5 4.5 3" stroke="currentColor" stroke-width="1.2" />
+      </svg>
+    </a>
+
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/gsap.min.js" defer></script>
+    <script src="https://cdn.jsdelivr.net/npm/gsap@3.12.7/dist/ScrollTrigger.min.js" defer></script>
+    <script src="src/js/main.js" defer></script>
+  </body>
+</html>
